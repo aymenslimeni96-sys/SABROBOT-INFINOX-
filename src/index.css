@@ -1,0 +1,254 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", "Noto Sans SC", system-ui, sans-serif;
+  --font-sans: "Tajawal", "Cairo", "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: "Tajawal", "Cairo", "Noto Sans SC", system-ui, sans-serif;
+    color: #110D04;
+    background-color: #FFFFFF;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #110D04;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Cairo", "Noto Sans SC", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Crisp Pure White & Rich Metallic Royal Gold Elevation System */
+.royal-card {
+  background: #FFFFFF;
+  border: 1.5px solid #D4AF37;
+  box-shadow:
+    0 10px 28px -14px rgba(184, 134, 11, 0.24),
+    0 2px 8px -2px rgba(212, 175, 55, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.royal-card:hover {
+  border-color: #B8860B;
+  box-shadow:
+    0 14px 36px -12px rgba(184, 134, 11, 0.34),
+    0 4px 12px -2px rgba(212, 175, 55, 0.2);
+}
+
+.royal-founder-card {
+  background: #FFFFFF;
+  border: 2px solid #D4AF37;
+  box-shadow:
+    0 16px 38px -12px rgba(212, 175, 55, 0.36),
+    0 0 0 1px rgba(235, 200, 92, 0.35),
+    inset 0 1px 0 rgba(255, 250, 224, 0.95);
+}
+
+.royal-community-card {
+  background: #FFFFFF;
+  border: 2px solid #D4AF37;
+  box-shadow:
+    0 16px 40px -14px rgba(212, 175, 55, 0.34),
+    inset 0 2px 0 rgba(244, 214, 114, 0.65);
+}
+
+.royal-gold-gradient {
+  background: linear-gradient(135deg, #8A5E00 0%, #B8860B 26%, #E5C158 52%, #C79316 76%, #8F6300 100%);
+  box-shadow:
+    0 8px 22px -6px rgba(184, 134, 11, 0.48),
+    inset 0 1px 0 rgba(255, 245, 196, 0.72);
+}
+
+.royal-gold-gradient:hover {
+  background: linear-gradient(135deg, #775000 0%, #A47506 28%, #ECC960 54%, #B8860B 78%, #7E5500 100%);
+  box-shadow:
+    0 12px 28px -6px rgba(184, 134, 11, 0.62),
+    inset 0 1px 0 rgba(255, 248, 210, 0.85);
+}
+
+.royal-gold-text {
+  background: linear-gradient(135deg, #7C5300 0%, #B8860B 45%, #E0B83D 75%, #9A6D04 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.royal-divider {
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent 0%, #D4AF37 50%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom rich royal gold scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9E7006;
+}
+
+/* =====================================================================
+   SABROBOT AI AUTOPILOT — Strictly Isolated Royal Black & Honey Gold CSS
+   Scoped exclusively to .sbr-ap-entry-btn and .sbr-ap-root
+   ===================================================================== */
+
+.sbr-ap-entry-btn {
+  background: linear-gradient(135deg, #090806 0%, #171209 55%, #0D0A06 100%);
+  border: 1.5px solid #D4A13A;
+  color: #F3D58D;
+  box-shadow:
+    0 8px 20px -10px rgba(10, 8, 4, 0.85),
+    0 0 18px -6px rgba(212, 161, 58, 0.45),
+    inset 0 1px 0 rgba(243, 213, 141, 0.25);
+  transition: transform 180ms ease, box-shadow 200ms ease, border-color 180ms ease;
+}
+
+.sbr-ap-entry-btn:hover {
+  border-color: #F3D58D;
+  box-shadow:
+    0 12px 26px -10px rgba(10, 8, 4, 0.92),
+    0 0 24px -4px rgba(231, 188, 91, 0.6),
+    inset 0 1px 0 rgba(243, 213, 141, 0.42);
+  transform: translateY(-1px);
+}
+
+.sbr-ap-entry-btn-active {
+  border-color: #F3D58D;
+  box-shadow:
+    0 0 0 2px rgba(212, 161, 58, 0.35),
+    0 10px 26px -10px rgba(10, 8, 4, 0.95);
+}
+
+.sbr-ap-root {
+  background:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(212, 161, 58, 0.14) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 40% at 90% 95%, rgba(196, 142, 36, 0.08) 0%, transparent 60%),
+    #070604;
+  color: #F5EBD4;
+  min-height: 100vh;
+}
+
+.sbr-ap-card {
+  background: linear-gradient(160deg, rgba(22, 18, 11, 0.96) 0%, rgba(12, 10, 7, 0.98) 100%);
+  border: 1px solid rgba(212, 161, 58, 0.24);
+  box-shadow:
+    0 16px 38px -22px rgba(0, 0, 0, 0.95),
+    0 0 28px -18px rgba(212, 161, 58, 0.42),
+    inset 0 1px 0 rgba(243, 213, 141, 0.08);
+  transition: border-color 200ms ease, box-shadow 220ms ease, transform 200ms ease;
+}
+
+.sbr-ap-card:hover {
+  border-color: rgba(231, 188, 91, 0.42);
+  box-shadow:
+    0 18px 42px -20px rgba(0, 0, 0, 0.98),
+    0 0 32px -14px rgba(212, 161, 58, 0.55),
+    inset 0 1px 0 rgba(243, 213, 141, 0.14);
+}
+
+.sbr-ap-btn-gold {
+  background: linear-gradient(135deg, #B58220 0%, #D4A13A 45%, #EBC86E 100%);
+  color: #090806;
+  border: 1px solid rgba(243, 213, 141, 0.65);
+  box-shadow: 0 8px 22px -10px rgba(212, 161, 58, 0.65);
+  transition: filter 180ms ease, transform 160ms ease, box-shadow 180ms ease;
+}
+
+.sbr-ap-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow: 0 10px 26px -8px rgba(231, 188, 91, 0.78);
+  transform: translateY(-1px);
+}
+
+.sbr-ap-btn-dark {
+  background: rgba(20, 17, 11, 0.95);
+  color: #E7BC5B;
+  border: 1px solid rgba(212, 161, 58, 0.32);
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.sbr-ap-btn-dark:hover:not(:disabled) {
+  background: rgba(34, 28, 17, 0.98);
+  border-color: rgba(231, 188, 91, 0.62);
+  color: #F7DFA2;
+}
+
+.sbr-ap-input {
+  background: #0D0B07;
+  border: 1px solid rgba(212, 161, 58, 0.28);
+  color: #F5EBD4;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.sbr-ap-input:focus {
+  outline: none;
+  border-color: #E7BC5B;
+  box-shadow: 0 0 0 2px rgba(212, 161, 58, 0.18);
+}
+
+.sbr-ap-gold-text {
+  background: linear-gradient(135deg, #C48E24 0%, #E7BC5B 48%, #F7E1A8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sbr-ap-fade-in {
+  animation: sbrApFadeIn 260ms ease-out both;
+}
+
+@keyframes sbrApFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sbr-ap-root ::-webkit-scrollbar-track {
+  background: #0B0906;
+}
+
+.sbr-ap-root ::-webkit-scrollbar-thumb {
+  background: rgba(212, 161, 58, 0.45);
+}
+
+.sbr-ap-root ::-webkit-scrollbar-thumb:hover {
+  background: #D4A13A;
+}
+

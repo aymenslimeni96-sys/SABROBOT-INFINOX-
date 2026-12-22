@@ -1,0 +1,6 @@
+{
+  "name": "SABROBOT — لوحة تحكم بوت ديسكورد",
+  "description": "لوحة تحكم عربية فاخرة لإدارة بوت ديسكورد SABROBOT ونظام التذاكر والحماية والترحيب والرتب والسجلات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

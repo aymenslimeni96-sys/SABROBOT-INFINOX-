@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local database files (use persistent DATA_DIR in production)
+sabrobot.db
+sabrobot.db-shm
+sabrobot.db-wal
